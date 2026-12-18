@@ -1,11 +1,25 @@
+
 {
   "cleanUrls": true,
+  "redirects": [
+    {
+      "source": "/admin",
+      "destination": "https://script.google.com/macros/s/AKfycbyAqdLjWT86Tj4Lwef3TpPXx7ETicxeT3jwY9ctln3ILH9HkfmERlwVypOE1pmNxwHctA/exec?page=admin",
+      "permanent": false
+    }
+  ],
   "headers": [
     {
       "source": "/(.*)",
       "headers": [
-        { "key": "X-Content-Type-Options", "value": "nosniff" },
-        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" }
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        }
       ]
     }
   ]
