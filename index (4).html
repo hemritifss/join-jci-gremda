@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Join JCI Gremda</title>
+<meta name="description" content="Ready to make an impact? Fill in the form and join JCI Gremda. تحب تؤثّر وتتأثّر؟ انضم لينا.">
+<meta name="theme-color" content="#0097D7">
+<link rel="icon" href="/logo.png">
+
+<!-- Link preview (Facebook, WhatsApp, Messenger). Replace YOUR-DOMAIN after the first deploy. -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Join JCI Gremda">
+<meta property="og:description" content="Ready to make an impact? Fill in the form and join us. 💙">
+<meta property="og:image" content="https://YOUR-DOMAIN.vercel.app/logo.png">
+
+<style>
+  html,body{height:100%;margin:0;background:#0097D7;font-family:system-ui,sans-serif}
+  .wait{position:fixed;inset:0;display:grid;place-items:center;color:#fff;gap:14px;text-align:center}
+  .wait div{width:38px;height:38px;border:4px solid rgba(255,255,255,.35);border-top-color:#fff;border-radius:50%;animation:s .8s linear infinite}
+  @keyframes s{to{transform:rotate(360deg)}}
+  iframe{position:fixed;inset:0;width:100%;height:100%;border:0;background:#EEF6FB}
+</style>
+</head>
+<body>
+<div class="wait"><div></div><noscript><a style="color:#fff" href="#" id="fallback">Open the form</a></noscript></div>
+<iframe id="app" title="JCI Gremda recruitment form" allow="clipboard-write" referrerpolicy="no-referrer"></iframe>
+
+<script>
+  // Paste your Apps Script web app URL here (Deploy > Manage deployments > Web app URL, ends with /exec)
+  var SCRIPT_URL = "https://script.google.com/macros/s/PASTE_YOUR_DEPLOYMENT_ID/exec";
+  document.getElementById("app").src = SCRIPT_URL;
+</script>
+</body>
+</html>
