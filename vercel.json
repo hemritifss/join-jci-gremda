@@ -4,7 +4,7 @@
   "redirects": [
     {
       "source": "/admin",
-      "destination": "https://script.google.com/macros/s/AKfycbyAqdLjWT86Tj4Lwef3TpPXx7ETicxeT3jwY9ctln3ILH9HkfmERlwVypOE1pmNxwHctA/exec?page=admin",
+      "destination": "https://script.google.com/macros/s/AKfycbyIU3YsvPodnngYVGX_6WdtQdoXsyQRuewPQHBmlOfjwh5IeYCYDXr13S8PqU4aFEk5cw/exec?page=admin",
       "permanent": false
     }
   ],
